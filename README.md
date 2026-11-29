@@ -1,199 +1,240 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:0891B2&height=220&section=header&text=Dipanshu%20Sandhaki&fontSize=46&fontColor=FFFFFF&animation=fadeIn&fontAlignY=37&desc=Software%20Developer%20%7C%20AI%20%26%20Web%20Engineering&descSize=16&descAlignY=58" alt="Dipanshu Sandhaki"/>
+<h1>Dipanshu Sandhaki</h1>
 
-<a href="https://my-portfolio-rho-three-94.vercel.app/">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=18&duration=3000&pause=1000&color=0891B2&center=true&vCenter=true&repeat=true&width=500&height=45&lines=Building+beyond+the+ordinary.;Engineering+intelligent+applications.;Turning+ideas+into+real-world+solutions.;Learn.+Build.+Innovate.+Repeat." alt="Typing animation"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=22A6D5&center=true&vCenter=true&repeat=true&width=480&height=45&lines=Full+Stack+Developer;AI+%26+Web+Enthusiast;Engineering+Digital+Experiences;Building+Beyond+the+Ordinary" alt="Animated introduction"/>
 
-<br/>
+<p>
+  Software Developer &nbsp;·&nbsp; MCA '26 &nbsp;·&nbsp; India
+</p>
 
-<a href="https://my-portfolio-rho-three-94.vercel.app/">
-  <img src="https://img.shields.io/badge/Portfolio-0D1117?style=for-the-badge&logo=vercel&logoColor=22D3EE" alt="Portfolio"/>
-</a>
-<a href="https://www.linkedin.com/in/dipanshusandhaki">
-  <img src="https://img.shields.io/badge/LinkedIn-0D1117?style=for-the-badge&logo=linkedin&logoColor=22D3EE" alt="LinkedIn"/>
-</a>
-<a href="mailto:dipanshusandhaki17@gmail.com">
-  <img src="https://img.shields.io/badge/Email-0D1117?style=for-the-badge&logo=gmail&logoColor=22D3EE" alt="Email"/>
-</a>
+<p>
+  <a href="https://my-portfolio-rho-three-94.vercel.app/"><img src="https://img.shields.io/badge/PORTFOLIO-0891B2?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio"/></a>
+  <a href="https://www.linkedin.com/in/dipanshusandhaki"><img src="https://img.shields.io/badge/LINKEDIN-2563EB?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:dipanshusandhaki17@gmail.com"><img src="https://img.shields.io/badge/EMAIL-4F46E5?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+</p>
 
-<br/><br/>
+<p>
+  <img src="https://img.shields.io/badge/OPEN_TO_OPPORTUNITIES-059669?style=flat-square" alt="Availability"/>
+  <img src="https://img.shields.io/badge/INDIA_%7C_REMOTE-475569?style=flat-square" alt="Location"/>
+</p>
 
-<img src="https://img.shields.io/badge/Open_to_Opportunities-064E3B?style=flat-square" alt="Open to opportunities"/>
-<img src="https://img.shields.io/badge/India_%7C_Remote-1E293B?style=flat-square" alt="Location"/>
+<sub>BUILD WITH PURPOSE &nbsp; / &nbsp; DESIGN WITH SIMPLICITY &nbsp; / &nbsp; INNOVATE WITH CURIOSITY</sub>
 
 </div>
 
-## About
+---
 
-Software Developer and MCA '26 graduate from Uttaranchal University, building modern web applications and intelligent digital solutions.
+## 01 / About
 
-- Experienced in MERN, Next.js and Ruby on Rails.
-- Interested in applied AI, scalable systems and product engineering.
-- Passionate about turning real-world problems into meaningful software.
+I'm a **Software Developer** and MCA graduate from **Uttaranchal University**, passionate about building intelligent, scalable and user-centric digital experiences.
 
-## Technology
+```yaml
+developer:
+  domain: Full Stack Development
+  experience: MERN, Next.js, Ruby on Rails
+  interests: Generative AI, Machine Learning, Product Engineering
+  education: Master of Computer Applications, 2026
+  mindset: Learn, Build, Innovate, Repeat
+```
+
+## 02 / Technology Stack
 
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=js,ts,java,python,ruby,react,nextjs,tailwind,nodejs,express,rails,flutter&theme=dark&perline=6"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=js,ts,java,python,ruby,react,nextjs,tailwind,nodejs,express,rails,flutter&theme=light&perline=6"/>
-  <img src="https://skillicons.dev/icons?i=js,ts,java,python,ruby,react,nextjs,tailwind,nodejs,express,rails,flutter&theme=dark&perline=6" alt="Languages and frameworks"/>
-</picture>
+<sub><b>PROGRAMMING LANGUAGES</b></sub>
 
-<br/><br/>
+<p>
+  <img src="https://skillicons.dev/icons?i=js,ts,python,java,ruby&theme=dark" alt="Programming languages"/>
+</p>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sklearn,git,github,aws,vercel,postman,vscode&theme=dark&perline=5"/>
-  <source media="(prefers-color-scheme: light)" srcset="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sklearn,git,github,aws,vercel,postman,vscode&theme=light&perline=5"/>
-  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,sklearn,git,github,aws,vercel,postman,vscode&theme=dark&perline=5" alt="Databases, machine learning and developer tools"/>
-</picture>
+<sub><b>FRAMEWORKS & LIBRARIES</b></sub>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,express,rails,flutter,tailwind,bootstrap&theme=dark&perline=8" alt="Frameworks"/>
+</p>
+
+<sub><b>ARTIFICIAL INTELLIGENCE & MACHINE LEARNING</b></sub>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=python,sklearn,tensorflow,opencv&theme=dark" alt="AI and machine learning"/>
+</p>
+
+<sub><b>DATABASES & DEVELOPER TOOLS</b></sub>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,postgres,mysql,git,github,postman,vscode&theme=dark&perline=7" alt="Databases and tools"/>
+</p>
+
+<sub><b>CLOUD & DEPLOYMENT</b></sub>
+
+<p>
+  <img src="https://skillicons.dev/icons?i=aws,vercel,netlify&theme=dark" alt="Cloud and deployment"/>
+</p>
 
 </div>
 
-## Selected Work
+## 03 / Featured Engineering Projects
 
 ### Artificial Intelligence & Machine Learning
 
-#### [RxScan — AI Prescription Reader](https://github.com/Dipanshu-sandhaki/RxScan-AI-Smart-Prescription-Reader-Health-Assistant)
+<img src="https://img.shields.io/badge/APPLIED_AI-4F46E5?style=flat-square"/> <img src="https://img.shields.io/badge/COMPUTER_VISION-0891B2?style=flat-square"/> <img src="https://img.shields.io/badge/GENERATIVE_AI-7C3AED?style=flat-square"/>
 
-AI-assisted prescription interpretation and digital health assistant.
+#### 🧠 [RxScan — AI Smart Prescription Reader](https://github.com/Dipanshu-sandhaki/RxScan-AI-Smart-Prescription-Reader-Health-Assistant)
 
-`TypeScript` `Applied AI` `HealthTech`
+AI-assisted prescription interpretation and intelligent digital health assistant.
 
-#### [Vision Guide — Intelligent Navigation](https://github.com/Dipanshu-sandhaki/Vision-Guide-AI-Navigation-for-the-Visually-Impaired)
+`TypeScript` `Artificial Intelligence` `HealthTech`
 
-Assistive navigation for visually impaired individuals using object detection and voice feedback.
+#### 👁️ [Vision Guide — AI Navigation](https://github.com/Dipanshu-sandhaki/Vision-Guide-AI-Navigation-for-the-Visually-Impaired)
+
+Assistive navigation application combining computer vision, real-time object detection and voice feedback for visually impaired individuals.
 
 `Flutter` `Python` `YOLOv8` `Computer Vision`
 
-#### [Flood Prediction System](https://github.com/Dipanshu-sandhaki/Flood-Prediction-System---Using-AI-ML)
+#### 🌊 [Flood Prediction System](https://github.com/Dipanshu-sandhaki/Flood-Prediction-System---Using-AI-ML)
 
-Machine learning dashboard for estimating flood risk using environmental and live weather data.
+Predictive analytics dashboard combining machine learning, environmental parameters and live weather data to estimate flood risk.
 
-`Python` `Scikit-learn` `Streamlit`
+`Python` `Scikit-learn` `Streamlit` `Weather API`
 
-#### [AI Product Generator](https://github.com/Dipanshu-sandhaki/ai-product-generator)
+#### ✨ [AI Product Generator](https://github.com/Dipanshu-sandhaki/ai-product-generator)
 
-Generative AI application for creating structured e-commerce product content.
+Generative AI application that transforms product inputs into structured titles, descriptions and relevant tags.
 
 `React` `Node.js` `OpenRouter API`
 
-### Events & Real-world Applications
+### Events & Impact-driven Applications
 
-#### [Prashan Baan — IT Utsav 3.0](https://github.com/Dipanshu-sandhaki/Prashan-Baan_IT-Quiz-App)
+<img src="https://img.shields.io/badge/FULL_STACK-0891B2?style=flat-square"/> <img src="https://img.shields.io/badge/REAL_WORLD_PROJECTS-059669?style=flat-square"/>
 
-Interactive IT quiz platform developed for IT Utsav 3.0 at Uttaranchal University.
+#### 🏆 [Prashan Baan — IT Utsav 3.0](https://github.com/Dipanshu-sandhaki/Prashan-Baan_IT-Quiz-App)
+
+Interactive IT quiz platform developed for **IT Utsav 3.0**, Uttaranchal University, Dehradun.
 
 `React` `Node.js` `MongoDB` `University Event`
 
-[Live Application](https://prashan-baan-it-quiz-app.vercel.app/)
+<a href="https://prashan-baan-it-quiz-app.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0891B2?style=flat-square&logo=vercel&logoColor=white" alt="Live demo"/></a>
+<a href="https://github.com/Dipanshu-sandhaki/Prashan-Baan_IT-Quiz-App"><img src="https://img.shields.io/badge/Source_Code-475569?style=flat-square&logo=github&logoColor=white" alt="Source code"/></a>
 
-#### [MeetPlan — Event Dashboard](https://github.com/Dipanshu-sandhaki/meetplan-dashboard)
+#### 📅 [MeetPlan — Event Dashboard](https://github.com/Dipanshu-sandhaki/meetplan-dashboard)
 
-Full-stack dashboard with Google Calendar integration and real-time event synchronization.
+Full-stack event management dashboard with Google Calendar integration and OAuth authentication.
 
 `Next.js` `Express.js` `Google Calendar API` `OAuth 2.0`
 
-[Live Application](https://meetplan-dashboard-nkny.vercel.app/)
+<a href="https://meetplan-dashboard-nkny.vercel.app/"><img src="https://img.shields.io/badge/Live_Demo-0891B2?style=flat-square&logo=vercel&logoColor=white" alt="Live demo"/></a>
+<a href="https://github.com/Dipanshu-sandhaki/meetplan-dashboard"><img src="https://img.shields.io/badge/Source_Code-475569?style=flat-square&logo=github&logoColor=white" alt="Source code"/></a>
 
-#### [BloodConnect](https://github.com/Dipanshu-sandhaki/BloodConnect---A-app-that-can-save-lives-for-real)
+#### ❤️ [BloodConnect](https://github.com/Dipanshu-sandhaki/BloodConnect---A-app-that-can-save-lives-for-real)
 
-A Next.js initiative focused on blood donation and social impact.
+A Next.js initiative focused on blood donation and meaningful social impact.
 
 `Next.js` `Social Impact`
 
 <details>
-<summary><b>Explore more engineering projects</b></summary>
+<summary><b>Explore additional projects</b></summary>
 
 <br/>
 
-- [MyBlog](https://github.com/Dipanshu-sandhaki/MyBlogAPP_Using-Turbo-Stimulas) — Ruby on Rails, Hotwire and PostgreSQL.
-- [Yumee](https://github.com/Dipanshu-sandhaki/Ecommerce-Food-App-Using---MERN-Stack) — Full-stack food ordering platform.
-- [URL Shortener](https://github.com/Dipanshu-sandhaki/URL-Shortner) — Lightweight URL management service.
-- [Weekly Task Scheduler](https://github.com/Dipanshu-sandhaki/Weekly-Task-Scheduler) — Productivity and task management application.
+- **[MyBlog](https://github.com/Dipanshu-sandhaki/MyBlogAPP_Using-Turbo-Stimulas)** — Ruby on Rails, Hotwire and PostgreSQL.
+- **[Yumee](https://github.com/Dipanshu-sandhaki/Ecommerce-Food-App-Using---MERN-Stack)** — Full-stack food ordering platform.
+- **[URL Shortener](https://github.com/Dipanshu-sandhaki/URL-Shortner)** — Lightweight URL management service.
+- **[Weekly Task Scheduler](https://github.com/Dipanshu-sandhaki/Weekly-Task-Scheduler)** — Productivity and task management application.
 
 </details>
 
-<div align="center">
+<p align="center">
+  <a href="https://github.com/Dipanshu-sandhaki?tab=repositories"><img src="https://img.shields.io/badge/EXPLORE_ALL_REPOSITORIES-4F46E5?style=for-the-badge&logo=github&logoColor=white" alt="All repositories"/></a>
+</p>
 
-<br/>
+## 04 / Professional Journey
 
-<a href="https://github.com/Dipanshu-sandhaki?tab=repositories">
-  <img src="https://img.shields.io/badge/Explore_All_Projects-0D1117?style=for-the-badge&logo=github&logoColor=22D3EE" alt="Explore all projects"/>
-</a>
+**Geogo Techsolutions Pvt. Ltd.**
 
-</div>
+`Feb 2026 — May 2026` · Full Stack Developer Intern
 
-## Professional Journey
+<sub>Ruby on Rails · PostgreSQL</sub>
 
-**Geogo Techsolutions** — Full Stack Developer Intern  
-<sub>Feb 2026 – May 2026 · Ruby on Rails & PostgreSQL</sub>
+**Zestos Ventures — GharPadharo**
 
-**Zestos Ventures / GharPadharo** — Full Stack Developer Intern  
-<sub>Jun 2025 – Sep 2025 · Next.js & TypeScript</sub>
+`Jun 2025 — Sep 2025` · Full Stack Developer Intern
 
-**Euphoria Genx** — MERN Stack Developer Intern  
-<sub>Jan 2024 – May 2024 · MERN Stack</sub>
+<sub>Next.js · TypeScript · Node.js · MongoDB</sub>
 
-## Development Activity
+**Euphoria Genx**
+
+`Jan 2024 — May 2024` · MERN Stack Developer Intern
+
+<sub>React.js · Express.js · Node.js · MongoDB</sub>
+
+## 05 / Development Activity
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Dipanshu-sandhaki&bg_color=0d1117&color=94a3b8&line=22d3ee&point=a78bfa&area=true&area_color=312e81&hide_border=true&hide_title=true"/>
   <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=Dipanshu-sandhaki&bg_color=ffffff&color=475569&line=0891b2&point=7c3aed&area=true&area_color=c4b5fd&hide_border=true&hide_title=true"/>
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dipanshu-sandhaki&bg_color=0d1117&color=94a3b8&line=22d3ee&point=a78bfa&area=true&area_color=312e81&hide_border=true&hide_title=true" alt="Development activity"/>
+  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Dipanshu-sandhaki&bg_color=0d1117&color=94a3b8&line=22d3ee&point=a78bfa&area=true&area_color=312e81&hide_border=true&hide_title=true" alt="GitHub development activity"/>
 </picture>
 
 </div>
 
-## Contribution Arcade
+## 06 / Contribution Arcade
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dipanshu-sandhaki/Dipanshu-sandhaki/output/pacman-contribution-graph-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dipanshu-sandhaki/Dipanshu-sandhaki/output/pacman-contribution-graph.svg"/>
-  <img width="100%" src="https://raw.githubusercontent.com/Dipanshu-sandhaki/Dipanshu-sandhaki/output/pacman-contribution-graph.svg" alt="Animated Pac-Man contribution graph"/>
+  <img width="100%" src="https://raw.githubusercontent.com/Dipanshu-sandhaki/Dipanshu-sandhaki/output/pacman-contribution-graph.svg" alt="Pac-Man contribution animation"/>
 </picture>
 
-<sub>Where code meets creativity.</sub>
+<sub>My GitHub contributions, reimagined as an arcade game.</sub>
 
 </div>
 
+## 07 / Continuous Learning
+
 <details>
-<summary><b>Certifications & Learning</b></summary>
+<summary><b>Certifications & Credentials</b></summary>
 
 <br/>
 
-- MERN Stack Development — GeeksforGeeks
-- Data Structures & Algorithms in Java — Hitbullsye
-- JavaScript — Scaler
-- AI for Engineers: GenAI Mastermind — Outskill
-- Diploma in Information Technology Application — YCTC
+- **MERN Stack Development** — GeeksforGeeks
+- **Data Structures & Algorithms in Java** — Hitbullsye
+- **JavaScript** — Scaler
+- **AI for Engineers: GenAI Mastermind** — Outskill
+- **Diploma in Information Technology Application** — YCTC
 
 </details>
 
+<p align="center">
+  <a href="https://leetcode.com/u/Dipanshusandhaki/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode"/></a>
+  <a href="https://www.geeksforgeeks.org/user/dipanshazdt/"><img src="https://img.shields.io/badge/GeeksforGeeks-2F8D46?style=for-the-badge&logo=geeksforgeeks&logoColor=white" alt="GeeksforGeeks"/></a>
+</p>
+
+---
+
 <div align="center">
 
-<br/>
+<h3>Let's build something meaningful.</h3>
 
-**Good software begins with a meaningful problem.**
+Open to collaborations, engineering challenges and innovative ideas.
 
-<a href="https://my-portfolio-rho-three-94.vercel.app/">Portfolio</a>
-&nbsp;·&nbsp;
-<a href="mailto:dipanshusandhaki17@gmail.com">Collaborate</a>
-&nbsp;·&nbsp;
-<a href="https://leetcode.com/u/Dipanshusandhaki/">LeetCode</a>
-&nbsp;·&nbsp;
-<a href="https://www.geeksforgeeks.org/user/dipanshazdt/">GeeksforGeeks</a>
+<p>
+  <a href="https://my-portfolio-rho-three-94.vercel.app/">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/dipanshusandhaki">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:dipanshusandhaki17@gmail.com">Get in touch</a>
+</p>
+
+<sub>DESIGNED WITH INTENT · ENGINEERED WITH CURIOSITY</sub>
 
 <br/><br/>
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0D1117,50:312E81,100:0891B2&height=90&section=footer" alt="Footer"/>
+<img src="https://img.shields.io/badge/Thanks_for_visiting-4F46E5?style=flat-square" alt="Thanks for visiting"/>
 
 </div>
